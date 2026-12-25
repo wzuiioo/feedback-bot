@@ -12,7 +12,19 @@ const {
   Events,
 } = require('discord.js');
 const { createCanvas, loadImage } = require('canvas');
+const express = require('express');
 const path = require('path');
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.get('/', (req, res) => {
+  res.status(200).send('OK');
+});
+
+app.listen(PORT, () => {
+  console.log(`Health server running on port ${PORT}`);
+});
 
 const client = new Client({
   intents: [GatewayIntentBits.Guilds],

@@ -6,7 +6,8 @@
     "start": "node index.js"
   },
   "dependencies": {
+    "canvas": "^2.11.2",
     "discord.js": "^14.16.3",
-    "canvas": "^2.11.2"
+    "express": "^4.21.2"
   }
 }

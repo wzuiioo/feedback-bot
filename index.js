@@ -20,8 +20,8 @@ const client = new Client({
 
 // ================= الإعدادات =================
 const TOKEN = process.env.DISCORD_TOKEN;
-const RATE_PANEL_CHANNEL_ID = 'ID_روم_تقييم-٢'; // حط ID روم تقييم-٢
-const FEEDBACK_CHANNEL_ID = 'ID_روم_تقييم';     // حط ID روم تقييم العام
+const RATE_PANEL_CHANNEL_ID = '1585977622062694442'; // روم تقييم-٢
+const FEEDBACK_CHANNEL_ID = '1577933262217805896';   // روم التقييم العام
 const BANNER_PATH = path.join(__dirname, 'IMG_0624.jpeg');
 // =============================================
 
